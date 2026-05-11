@@ -1,0 +1,41 @@
+{
+  "name": "openclaw-memory-monitor",
+  "version": "0.1.0",
+  "description": "Local web UI for browsing OpenClaw memory files, SQLite tables, and embeddings.",
+  "type": "module",
+  "bin": {
+    "openclaw-memory-monitor": "./bin/openclaw-memory-monitor.js",
+    "oc-memory": "./bin/openclaw-memory-monitor.js"
+  },
+  "files": [
+    "bin",
+    "src",
+    "README.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "start": "node ./bin/openclaw-memory-monitor.js",
+    "snapshot": "node ./bin/openclaw-memory-monitor.js snapshot",
+    "test": "node --test"
+  },
+  "keywords": [
+    "openclaw",
+    "memory",
+    "sqlite",
+    "embeddings",
+    "monitoring"
+  ],
+  "author": "Oakley Hall",
+  "license": "MIT",
+  "engines": {
+    "node": ">=23.4"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/ohall/openclaw-memory-monitor.git"
+  },
+  "bugs": {
+    "url": "https://github.com/ohall/openclaw-memory-monitor/issues"
+  },
+  "homepage": "https://github.com/ohall/openclaw-memory-monitor#readme"
+}
